@@ -1,0 +1,59 @@
+********************
+
+Montgomery College
+
+CMSC140 - Project 2: Grade Calculator
+
+********************
+
+
+Enter information for two students.
+
+
+Student 1 ID: 001
+
+Student 1 full name: Bob Bush
+
+Student 1 age: 18
+
+Student 1 exam score (0 - 100): 98
+
+
+
+
+Student 2 ID: 002
+
+Student 2 full name: Greg Clinton
+
+Student 2 age: 25
+
+Student 2 exam score (0 - 100): 87
+
+
+
+======================= Grade Report (UMD) =======================
+
+
+
+ID      Name                Age   Score   Grade   Remark
+==================================================================
+1       Bob Bush            18    98.0    A       Excellent performance
+2       Greg Clinton        25    87.0    B       Good performance
+======================= Class Summary ============================
+
+Number of valid scores: 2
+
+Average score             :92.5
+Maximum score             :98.0
+Minimum score             :87.0
+
+
+PROGRAMMER: Luis Aguero
+Course CMSC140: CRN 40020
+Semester: Summer 2026
+CMSC 140 Project 2
+Due Date: 06/22/2026
+
+C:\Users\LuisI\OneDrive\Farmers Insurance Backup\Luis Aguero\Montgomery College Docs\2026\CMSC140\Projects\LAguero_Pr2\x64\Debug\LAguero_Pr2.exe (process 39252) exited with code 0 (0x0).
+To automatically close the console when debugging stops, enable Tools->Options->Debugging->Automatically close the console when debugging stops.
+Press any key to close this window . . .

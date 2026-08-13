@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LAguero_Pr2/LAguero_Pr2.vcxproj" Id="de54e3ee-9a45-44e4-9a15-8623ace4c3ad" />
+</Solution>
